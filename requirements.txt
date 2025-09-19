@@ -1,0 +1,16 @@
+Voici les fichiers `README.md` et `requirements.txt` créés pour votre projet de détection de fraude de carte bancaire. Vous pouvez les inclure dans votre dépôt GitHub avec votre notebook pour une présentation plus professionnelle.
+
+-----
+
+## `README.md`
+
+```markdown
+# Détection de fraude de carte bancaire avec XGBoost
+
+numpy
+matplotlib
+pandas
+seaborn
+xgboost
+scikit-learn
+scipy
