@@ -12,7 +12,6 @@ Le jeu de données utilisé est le [Credit Card Fraud Detection Dataset](https:/
 Le jeu de données a été collecté et analysé dans le cadre d'une collaboration de recherche entre **Worldline** et le **Machine Learning Group (http://mlg.ulb.ac.be)** de l'Université Libre de Bruxelles (ULB) sur l'exploration de grandes quantités de données et la détection de fraude.
 
 **Citation :**
-Si vous utilisez ce jeu de données dans vos propres travaux de recherche, veuillez citer l'une des publications suivantes :
 
 * Andrea Dal Pozzolo, Olivier Caelen, Reid A. Johnson and Gianluca Bontempi. Calibrating Probability with Undersampling for Unbalanced Classification. In Symposium on Computational Intelligence and Data Mining (CIDM), IEEE, 2015
 * Dal Pozzolo, Andrea; Caelen, Olivier; Le Borgne, Yann-Ael; Waterschoot, Serge; Bontempi, Gianluca. Learned lessons in credit card fraud detection from a practitioner perspective, Expert systems with applications,41,10,4915-4928,2014, Pergamon
